@@ -1,7 +1,7 @@
 import os
 
-# Revised: the note argues with the mirror, not the reader.
-line = "Ignore the mirror, it's having a bad day — you, on the other hand, look suspiciously employable."
+# Revised: the mirror loses the argument.
+line = "Ignore the mirror, it woke up grumpy — you look like the plot twist where everything works out."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
